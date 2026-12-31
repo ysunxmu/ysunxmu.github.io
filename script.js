@@ -231,6 +231,7 @@ function renderTeamPage() {
         const photo = document.createElement("img");
         photo.className = "team-photo";
         photo.src = entry.photo;
+        if (entry.photoPosition) photo.style.objectPosition = entry.photoPosition;
         photo.alt = `${entry.name} photo`;
         photoWrap.appendChild(photo);
         row.appendChild(photoWrap);
