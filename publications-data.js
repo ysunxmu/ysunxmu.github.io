@@ -1,5 +1,70 @@
 window.sitePublications = [
   {
+    "number": 139,
+    "authors": "J. Zhai, L. Wei, C. Gao, Y. Sun",
+    "title": "Quantifying the Effects of Nickel on Earth's Inner-Core Nucleation",
+    "venue": "Geophys. Res. Lett. 53, e2026GL124720 (2026)",
+    "year": "2026",
+    "links": [
+      {
+        "url": "https://doi.org/10.1029/2026GL124720",
+        "label": "link"
+      }
+    ]
+  },
+  {
+    "number": 138,
+    "authors": "L. Gao, J.-Q. Gao, Q.-Z. Bu, Q. Yang, Y. Sun, K.-M. Ho, Q. Wang, J. C. Dyre, H.-B. Yu",
+    "title": "Beyond geometry orders: uncovering bonding-heterogeneity-dominated structure-relaxation coupling in glasses",
+    "venue": "Natl. Sci. Rev. 13, nwag006 (2026)",
+    "year": "2026",
+    "links": [
+      {
+        "url": "https://doi.org/10.1093/nsr/nwag006",
+        "label": "link"
+      }
+    ]
+  },
+  {
+    "number": 137,
+    "authors": "T. Wan, L. Wei, Z. Wu, R. M. Wentzcovitch, Y. Sun",
+    "title": "Assessing foundational atomistic models for iron alloys under Earth's core conditions",
+    "venue": "Phys. Rev. Mater. 10, 093608 (2026)",
+    "year": "2026",
+    "links": [
+      {
+        "url": "https://doi.org/10.1103/vsf5-3pvf",
+        "label": "link"
+      }
+    ]
+  },
+  {
+    "number": 136,
+    "authors": "T. Wan, C. Luo, Z. Zhang, Y. Sun, R. M. Wentzcovitch",
+    "title": "Ferroelastic hysteresis, shear modulus softening, and the tetragonal↔cubic transition in davemaoite",
+    "venue": "Sci. Adv. 12, eaed7601 (2026)",
+    "year": "2026",
+    "links": [
+      {
+        "url": "https://doi.org/10.1126/sciadv.aed7601",
+        "label": "link"
+      }
+    ]
+  },
+  {
+    "number": 135,
+    "authors": "X.-K. Wei, A. R. Jalil, J. Jiang, Q. Li, M. Wang, Y. Sun, L. You",
+    "title": "Intrinsic Defect-Induced Exotic Polarization Waves in Van der Waals Layered Topological Insulators",
+    "venue": "Adv. Mater. e74576 (2026)",
+    "year": "2026",
+    "links": [
+      {
+        "url": "https://doi.org/10.1002/adma.74576",
+        "label": "link"
+      }
+    ]
+  },
+  {
     "number": 134,
     "authors": "M. Wang, Y.-X. Lin, Z. Huang, Y. Sun, S. Wu, X. Cao",
     "title": "A Geometric-Electronic Principle for Curvature-Driven Single-Atom Catalysis",

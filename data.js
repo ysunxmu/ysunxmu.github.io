@@ -16,7 +16,8 @@
           { name: "Junjie Jiang (蒋俊杰)", role: "Graduate student | 2024-now", roleZh: "研究生 | 2024-至今", photo: "photo/jjj.jpg" },
           { name: "Xiaowei Wang (王小维)", role: "Graduate student | 2025-now", roleZh: "研究生 | 2025-至今", photo: "photo/wxw.jpg" },
           { name: "Guohong Pan (潘国弘)", role: "Undergraduate student | 2025-now | Research assistant/大学生创新创业训练计划项目", roleZh: "本科生 | 2025-至今 | 科研助理/大学生创新创业训练计划项目", photo: "photo/image.avif" },
-          { name: "Yi Wang (王一)", role: "Undergraduate student | 2026-now | Research assistant", roleZh: "本科生 | 2026-至今 | 科研助理", photo: "photo/image.avif" }
+          { name: "Yi Wang (王一)", role: "Undergraduate student | 2026-now | Research assistant", roleZh: "本科生 | 2026-至今 | 科研助理", photo: "photo/image.avif" },
+          { name: "Hongyi Zhu (朱泓屹)", role: "Undergraduate student | 2026-now | 大学生创新创业训练计划项目", roleZh: "本科生 | 2026-至今 | 大学生创新创业训练计划项目", photo: "photo/image.avif" }
         ]
       },
       {

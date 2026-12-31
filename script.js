@@ -357,7 +357,8 @@ function renderTalksPage() {
         ? entry.invited
         : metaHasInvited;
       const metaText = metaHasInvited ? entry.meta.replace(invitedToken, ", ") : entry.meta;
-      const titleText = isInvited ? `${entry.title} (${language === "zh" ? "邀请报告" : "invited"})` : entry.title;
+      const title = language === "zh" ? entry.titleZh || entry.title : entry.title;
+      const titleText = isInvited ? `${title} (${language === "zh" ? "邀请报告" : "invited"})` : title;
 
       if (!eventGroups.has(metaText)) eventGroups.set(metaText, []);
       eventGroups.get(metaText).push({

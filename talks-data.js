@@ -1,5 +1,78 @@
 window.siteTalks = [
   {
+    "year": "2026",
+    "meta": "San Francisco (Dec.), AGU26",
+    "title": "Multiscale simulations of Earth’s inner core formation and structure",
+    "invited": true,
+    "links": [
+      {
+        "url": "https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Paper/2071843",
+        "label": "link"
+      }
+    ]
+  },
+  {
+    "year": "2026",
+    "meta": "Hefei (Nov.), 实验矿物岩石地球化学2026年学术研讨会",
+    "title": "Multiscale Simulations of Crystallization in Earth’s Inner Core"
+  },
+  {
+    "year": "2026",
+    "meta": "Nanjing (Aug.), 24th General Meeting of the International Mineralogical Association (IMA2026)",
+    "title": "Thermodynamics of Superionic Phases in Earth’s Inner Core (by Zepeng Wu)"
+  },
+  {
+    "year": "2026",
+    "meta": "Calgary (Aug.), 27th Congress and General Assembly of the International Union of Crystallography (IUCr2026)",
+    "title": "Atomistic simulations of iron alloys under Earth’s inner core conditions",
+    "invited": true,
+    "links": [
+      {
+        "url": "https://event.fourwaves.com/iucr-2026/pages/f5b63362-5e7e-41fd-bc25-c0c7a3f55fca",
+        "label": "link"
+      }
+    ]
+  },
+  {
+    "year": "2026",
+    "meta": "Xiamen (May), 9th International Conference on Matter and Radiation at Extremes (ICMRE2026)",
+    "title": "Atomistic simulations of iron alloys under Earth’s core conditions",
+    "invited": true,
+    "links": [
+      {
+        "url": "https://icmre2026.mre.org.cn/en-us/",
+        "label": "link"
+      }
+    ]
+  },
+  {
+    "year": "2026",
+    "meta": "Guangzhou (Apr.), 第十一届青年地学论坛",
+    "title": "Radial Gradient of Superionic Hydrogen in Earth’s Inner Core (by Zepeng Wu)",
+    "titleZh": "超离子态氢在内核中的浓度梯度 (by Zepeng Wu)"
+  },
+  {
+    "year": "2026",
+    "meta": "Guangzhou (Apr.), 第十一届青年地学论坛",
+    "title": "Phase Diagram and Nucleation of Iron-Nickel Alloys under Earth's Core Conditions (by Liangrui Wei)"
+  },
+  {
+    "year": "2026",
+    "meta": "Guangzhou (Apr.), 第十一届青年地学论坛",
+    "title": "Crystallization Model of Earth’s Inner Core (by Chen Gao)"
+  },
+  {
+    "year": "2026",
+    "meta": "Guangzhou (Apr.), 第十一届青年地学论坛",
+    "title": "Tetragonal Fe₂O: The Stable Iron Oxide at Earth’s Core Conditions (by Junjie Jiang)"
+  },
+  {
+    "year": "2026",
+    "meta": "São Paulo (Feb.), Workshop on High-Pressure Mineral Physics and Geophysics Applications, ICTP-SAIFR",
+    "title": "Atomistic simulations of iron alloys under the Earth’s core conditions",
+    "invited": true
+  },
+  {
     "year": "2025",
     "meta": "New Orleans (Dec.), invited, AGU25",
     "title": "Fe-Ni Phase Diagram: Mineral Physics Implications for a Layered Inner Core",
